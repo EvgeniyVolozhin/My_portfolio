@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.poppins {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
